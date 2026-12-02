@@ -18,9 +18,7 @@ void ConsoleInput::start() {
 }
 
 void ConsoleInput::stop() {
-    if (!running_.exchange(false)) {
-        return;
-    }
+    running_.store(false);
     if (worker_.joinable()) {
         worker_.join();
     }
