@@ -17,6 +17,7 @@ add_executable(ns_ai
     src/camera.cpp
     src/console_input.cpp
     src/mind.cpp
+    src/mind_storage.cpp
 )
 
 target_include_directories(ns_ai PRIVATE
